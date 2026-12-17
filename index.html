@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre petit quiz ❤️</title>
+    <link rel="stylesheet" href="styleA.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="heart">❤️</div>
+            <h1>Notre petit quiz</h1>
+            <p>Un petit jeu rien que pour toi, Engy bb 💕</p>
+        </header>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <p id="progressText">Question 1 / 20</p>
+
+        <div id="quiz">
+            <span id="typeQuestion">VRAI OU FAUX</span>
+
+            <h2 id="question">
+                Moussa est parfois jaloux parce qu'il tient énormément à toi.
+            </h2>
+
+            <div id="answers"></div>
+        </div>
+
+        <div id="feedback" class="feedback hidden">
+            <div id="feedbackIcon">❤️</div>
+            <h3 id="feedbackTitle">Petit message</h3>
+            <p id="feedbackMessage"></p>
+            <button id="nextButton">Question suivante ➜</button>
+        </div>
+
+        <div id="finalScreen" class="hidden">
+            <div class="heart">💗</div>
+            <h2>Félicitations Engy bb !</h2>
+            <p>Tu es arrivée au bout de notre petit quiz.</p>
+            <p id="finalMessage"></p>
+        </div>
+
+        <footer>
+            Fait avec amour par Moussa ❤️
+        </footer>
+
+    </div>
+
+    <script src="scriptA.js"></script>
+</body>
+</html>
